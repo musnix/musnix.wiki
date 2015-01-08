@@ -1,8 +1,9 @@
-NixOS for Musicians
+# NixOS for Musicians
 Computer audio users and developers  need a reliable system, yet they also need to be able to try out new tools without compromising stability.
 NixOS provides exactly that.
 
-* NixOS is a declarative system. This means you define your entire system in a single text file. When you deploy such a configuration, it doesn't matter what the previous state of the system was; you get just what you defined. So no more reinstalls, no matter how wild you hack!!
+* NixOS is a declarative system. This means you define your entire system in a single text file. When you deploy such a configuration, it doesn't matter what the previous state of the system was; you get just what you defined. 
+  So no more reinstalls, no matter how wild you hack!!
 
  * This is not only very handy for when you've got a worthwhile config that you want to backup or share, but also for fault finding, for example on IRC.
 
