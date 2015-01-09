@@ -1,4 +1,3 @@
-# NixOS for Musicians
 Computer audio users and developers  need a reliable system, yet they also need to be able to try out new tools without compromising stability.
 NixOS provides exactly that.
 
