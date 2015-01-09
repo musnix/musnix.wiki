@@ -5,7 +5,7 @@ NixOS provides exactly that.
 * NixOS is a declarative system. This means you define your entire system in a single text file. When you deploy such a configuration, it doesn't matter what the previous state of the system was; you get just what you defined. 
   So no more reinstalls, no matter how wild you hack!!
 
- * This is not only very handy for when you've got a worthwhile config that you want to backup or share, but also for fault finding, for example on IRC.
+ * This is not only very handy for when you've got a worthwhile config that you want to backup, put under version control or share, but also for fault finding, for example on IRC.
 
  * It can also be used for musical collaboration: Share exactly the same tools so that you can work without risk of running into incompatibilities or corrupting files.
 
